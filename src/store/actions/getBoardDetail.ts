@@ -19,7 +19,7 @@ export const getBoardDetail = async function (this: any, id: Board['id']) {
       return a.order - b.order;
     });
     this.lists = lists.data;
-    if (lists.data.length) this.createListInput = false;
+    this.createListInput = false;
 
     // if there are no lists, don’t fetch cards
     this.lists.forEach((list: List, index: number) => {

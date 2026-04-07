@@ -1,0 +1,16 @@
+{
+  "name": "transmedia-qa-cypress",
+  "version": "1.0.0",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:ui": "cypress run --spec 'e2e/ui/**/*.cy.js'",
+    "cy:run:api": "cypress run --spec 'e2e/api/**/*.cy.js'",
+    "cy:open:electron": "cypress open --browser electron",
+    "cy:run:electron": "cypress run --browser electron"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  }
+}
+
